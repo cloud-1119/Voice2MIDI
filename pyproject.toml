@@ -1,0 +1,18 @@
+[project]
+name = "voice2midi"
+version = "0.1.0"
+description = "Convert monophonic vocal recordings to MIDI notes and a pitch curve"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "scipy",
+    "soundfile",
+    "pillow",
+]
+
+[project.optional-dependencies]
+gui = ["PySide6>=6.8"]
+
+[project.scripts]
+voice2midi = "voice2midi.cli:main"
+voice2midi-gui = "voice2midi.gui.app:main"

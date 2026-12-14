@@ -1,0 +1,3 @@
+.spectra/
+docs/spectra/.vector-search.db*
+__pycache__/

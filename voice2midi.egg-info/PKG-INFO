@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: voice2midi
+Version: 0.1.0
+Summary: Convert monophonic vocal recordings to MIDI notes and a pitch curve
+Requires-Python: >=3.11
+Requires-Dist: numpy
+Requires-Dist: scipy
+Requires-Dist: soundfile
+Requires-Dist: pillow
+Provides-Extra: gui
+Requires-Dist: PySide6>=6.8; extra == "gui"
